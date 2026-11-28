@@ -1,0 +1,17 @@
+{
+    "products":
+   [
+    {
+        "id":1,
+        "name":"Rasagna",
+        "image":"https://i.natgeofe.com/k/f7b43cf8-3d0b-4b78-8717-bd49db032d70/indian-peafowl-tail-spread-closeup_3x4.jpg"
+    },
+
+    {
+        "id":2,
+        "name":"Vyshnnavi",
+        "image":"https://parrots.org/wp-content/uploads/2023/01/Red-winged-Parrot-female3-scaled-1-683x1024.jpg"
+    }
+   
+  ]
+}
